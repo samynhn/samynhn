@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-04",
  "repos": "10",
- "stars": "0",
+ "stars": "7",
  "followers": "4",
- "commits": "76",
+ "commits": "77",
  "loc": "161,624",
- "loc_add": "284,851",
- "loc_del": "123,227",
+ "loc_add": "284,853",
+ "loc_del": "123,229",
  "contributed": "8",
  "per_repo": {
   "110_2_NTUT_IOS": [
@@ -15,9 +15,9 @@
    15
   ],
   "LiteCa": [
-   3,
-   7125,
-   9
+   4,
+   7127,
+   11
   ],
   "my-slide": [
    6,
