@@ -3,10 +3,10 @@
  "repos": "10",
  "stars": "0",
  "followers": "4",
- "commits": "75",
- "loc": "161,622",
- "loc_add": "284,847",
- "loc_del": "123,225",
+ "commits": "76",
+ "loc": "161,624",
+ "loc_add": "284,851",
+ "loc_del": "123,227",
  "contributed": "8",
  "per_repo": {
   "110_2_NTUT_IOS": [
@@ -15,9 +15,9 @@
    15
   ],
   "LiteCa": [
-   2,
-   7121,
-   7
+   3,
+   7125,
+   9
   ],
   "my-slide": [
    6,
