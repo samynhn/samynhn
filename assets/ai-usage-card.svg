@@ -39,74 +39,74 @@
   @media (prefers-reduced-motion: reduce){*{animation:none !important}}
 </style><rect class="bg" x=".5" y=".5" width="959" height="870" rx="6"/><text class="fg title" x="32.0" y="46.0" text-anchor="start" >AI Coding Activity</text>
 <text class="mut cap" x="32.0" y="68.0" text-anchor="start" >DEC 10, 2025 – DEC 09, 2026  ·  CLAUDE · CODEX · CURSOR · OPENROUTER</text>
-<text class="mut s" x="928.0" y="46.0" text-anchor="end" >27.06B tokens in 365 days</text>
+<text class="mut s" x="928.0" y="46.0" text-anchor="end" >27.14B tokens in 365 days</text>
 <text class="faint xs" x="928.0" y="66.0" text-anchor="end" >Primary tool (30d): Claude 80%</text>
 <line class="rule" x1="32.0" y1="92.0" x2="928.0" y2="92.0" stroke-width="1" />
 <text class="mut cap" x="32.0" y="118.0" text-anchor="start" >TOKENS · 30D</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:0ms;animation-duration:70ms">673.9M</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:70ms;animation-duration:70ms">1.28B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:140ms;animation-duration:70ms">1.82B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:210ms;animation-duration:70ms">2.31B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:280ms;animation-duration:70ms">2.73B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:350ms;animation-duration:70ms">3.10B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:420ms;animation-duration:70ms">3.43B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:490ms;animation-duration:70ms">3.70B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:560ms;animation-duration:70ms">3.94B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:630ms;animation-duration:70ms">4.13B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:700ms;animation-duration:70ms">4.29B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:770ms;animation-duration:70ms">4.42B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:840ms;animation-duration:70ms">4.52B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:910ms;animation-duration:70ms">4.60B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:980ms;animation-duration:70ms">4.65B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1050ms;animation-duration:70ms">4.69B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1120ms;animation-duration:70ms">4.71B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1190ms;animation-duration:70ms">4.72B</text>
-<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1260ms;animation-duration:70ms">4.72B</text>
-<text class="fg kpi num cfin" x="32.0" y="144.0" text-anchor="start" style="animation-duration:1330ms">4.73B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:0ms;animation-duration:70ms">685.8M</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:70ms;animation-duration:70ms">1.30B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:140ms;animation-duration:70ms">1.86B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:210ms;animation-duration:70ms">2.35B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:280ms;animation-duration:70ms">2.78B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:350ms;animation-duration:70ms">3.16B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:420ms;animation-duration:70ms">3.49B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:490ms;animation-duration:70ms">3.77B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:560ms;animation-duration:70ms">4.01B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:630ms;animation-duration:70ms">4.21B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:700ms;animation-duration:70ms">4.37B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:770ms;animation-duration:70ms">4.50B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:840ms;animation-duration:70ms">4.60B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:910ms;animation-duration:70ms">4.68B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:980ms;animation-duration:70ms">4.73B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1050ms;animation-duration:70ms">4.77B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1120ms;animation-duration:70ms">4.79B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1190ms;animation-duration:70ms">4.80B</text>
+<text class="fg kpi num cf" x="32.0" y="144.0" text-anchor="start" style="animation-delay:1260ms;animation-duration:70ms">4.81B</text>
+<text class="fg kpi num cfin" x="32.0" y="144.0" text-anchor="start" style="animation-duration:1330ms">4.81B</text>
 <line class="rule" x1="181.3" y1="104.0" x2="181.3" y2="148.0" stroke-width="1" />
 <text class="mut cap" x="197.3" y="118.0" text-anchor="start" >EST. API COST · 30D</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:0ms;animation-duration:70ms">$256</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:70ms;animation-duration:70ms">$487</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:140ms;animation-duration:70ms">$694</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:210ms;animation-duration:70ms">$877</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:280ms;animation-duration:70ms">$1,039</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:350ms;animation-duration:70ms">$1,181</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:420ms;animation-duration:70ms">$1,304</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:490ms;animation-duration:70ms">$1,410</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:560ms;animation-duration:70ms">$1,499</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:630ms;animation-duration:70ms">$1,573</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:700ms;animation-duration:70ms">$1,634</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:770ms;animation-duration:70ms">$1,683</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:840ms;animation-duration:70ms">$1,721</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:910ms;animation-duration:70ms">$1,749</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:980ms;animation-duration:70ms">$1,770</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1050ms;animation-duration:70ms">$1,784</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1120ms;animation-duration:70ms">$1,792</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1190ms;animation-duration:70ms">$1,796</text>
-<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1260ms;animation-duration:70ms">$1,798</text>
-<text class="fg kpi num cfin" x="197.3" y="144.0" text-anchor="start" style="animation-duration:1330ms">$1,798</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:0ms;animation-duration:70ms">$261</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:70ms;animation-duration:70ms">$496</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:140ms;animation-duration:70ms">$707</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:210ms;animation-duration:70ms">$894</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:280ms;animation-duration:70ms">$1,059</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:350ms;animation-duration:70ms">$1,203</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:420ms;animation-duration:70ms">$1,328</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:490ms;animation-duration:70ms">$1,436</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:560ms;animation-duration:70ms">$1,527</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:630ms;animation-duration:70ms">$1,603</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:700ms;animation-duration:70ms">$1,665</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:770ms;animation-duration:70ms">$1,714</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:840ms;animation-duration:70ms">$1,753</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:910ms;animation-duration:70ms">$1,782</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:980ms;animation-duration:70ms">$1,803</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1050ms;animation-duration:70ms">$1,817</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1120ms;animation-duration:70ms">$1,825</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1190ms;animation-duration:70ms">$1,830</text>
+<text class="fg kpi num cf" x="197.3" y="144.0" text-anchor="start" style="animation-delay:1260ms;animation-duration:70ms">$1,831</text>
+<text class="fg kpi num cfin" x="197.3" y="144.0" text-anchor="start" style="animation-duration:1330ms">$1,831</text>
 <line class="rule" x1="330.7" y1="104.0" x2="330.7" y2="148.0" stroke-width="1" />
 <text class="mut cap" x="346.7" y="118.0" text-anchor="start" >DAILY AVG · 30D</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:0ms;animation-duration:70ms">22.5M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:70ms;animation-duration:70ms">42.7M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:140ms;animation-duration:70ms">60.8M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:210ms;animation-duration:70ms">76.9M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:280ms;animation-duration:70ms">91.1M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:350ms;animation-duration:70ms">103.5M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:420ms;animation-duration:70ms">114.2M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:490ms;animation-duration:70ms">123.5M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:560ms;animation-duration:70ms">131.3M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:630ms;animation-duration:70ms">137.8M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:700ms;animation-duration:70ms">143.2M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:770ms;animation-duration:70ms">147.4M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:840ms;animation-duration:70ms">150.8M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:910ms;animation-duration:70ms">153.3M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:980ms;animation-duration:70ms">155.0M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1050ms;animation-duration:70ms">156.2M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1120ms;animation-duration:70ms">157.0M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1190ms;animation-duration:70ms">157.3M</text>
-<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1260ms;animation-duration:70ms">157.5M</text>
-<text class="fg kpi num cfin" x="346.7" y="144.0" text-anchor="start" style="animation-duration:1330ms">157.5M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:0ms;animation-duration:70ms">22.9M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:70ms;animation-duration:70ms">43.4M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:140ms;animation-duration:70ms">61.9M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:210ms;animation-duration:70ms">78.2M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:280ms;animation-duration:70ms">92.7M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:350ms;animation-duration:70ms">105.3M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:420ms;animation-duration:70ms">116.3M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:490ms;animation-duration:70ms">125.7M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:560ms;animation-duration:70ms">133.6M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:630ms;animation-duration:70ms">140.3M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:700ms;animation-duration:70ms">145.7M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:770ms;animation-duration:70ms">150.0M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:840ms;animation-duration:70ms">153.4M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:910ms;animation-duration:70ms">156.0M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:980ms;animation-duration:70ms">157.8M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1050ms;animation-duration:70ms">159.0M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1120ms;animation-duration:70ms">159.7M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1190ms;animation-duration:70ms">160.1M</text>
+<text class="fg kpi num cf" x="346.7" y="144.0" text-anchor="start" style="animation-delay:1260ms;animation-duration:70ms">160.3M</text>
+<text class="fg kpi num cfin" x="346.7" y="144.0" text-anchor="start" style="animation-duration:1330ms">160.3M</text>
 <line class="rule" x1="480.0" y1="104.0" x2="480.0" y2="148.0" stroke-width="1" />
 <text class="mut cap" x="496.0" y="118.0" text-anchor="start" >ACTIVE DAYS</text>
 <text class="fg kpi num cf" x="496.0" y="144.0" text-anchor="start" style="animation-delay:0ms;animation-duration:70ms">19</text>
@@ -493,11 +493,15 @@
 <rect class="px pr t-claude" x="914.8" y="368.0" width="8" height="8" style="animation-delay:0ms"/>
 <rect class="px pr t-claude" x="904.8" y="358.0" width="8" height="8" style="animation-delay:45ms"/>
 <rect class="px pr t-claude" x="914.8" y="358.0" width="8" height="8" style="animation-delay:45ms"/>
-<rect class="px pr t-claude" x="904.8" y="348.0" width="8" height="8" style="animation:pr .3s steps(3,end) 90ms both, blink 1.3s step-end 390ms infinite"/>
+<rect class="px pr t-claude" x="904.8" y="348.0" width="8" height="8" style="animation-delay:90ms"/>
+<rect class="px pr t-claude" x="914.8" y="348.0" width="8" height="8" style="animation-delay:90ms"/>
+<rect class="px pr t-claude" x="904.8" y="338.0" width="8" height="8" style="animation-delay:135ms"/>
+<rect class="px pr t-claude" x="914.8" y="338.0" width="8" height="8" style="animation-delay:135ms"/>
+<rect class="px pr t-claude" x="904.8" y="328.0" width="8" height="8" style="animation:pr .3s steps(3,end) 180ms both, blink 1.3s step-end 480ms infinite"/>
 </g>
 <text class="faint xs num" x="913.8" y="394.0" text-anchor="middle" >Dec 09</text>
 <text class="fg xs num b late" x="487.8" y="260.0" text-anchor="middle" style="animation-delay:795ms">419.9M</text>
-<text class="faint xs" x="928.0" y="222.0" text-anchor="end" >Today 91.9M · faded column is still accumulating</text>
+<text class="faint xs" x="928.0" y="222.0" text-anchor="end" >Today 175.5M · faded column is still accumulating</text>
 <line class="rule" x1="32.0" y1="410.0" x2="928.0" y2="410.0" stroke-width="1" />
 <text class="mut cap" x="32.0" y="442.0" text-anchor="start" >PLAN LIMITS</text>
 <text class="faint xs" x="928.0" y="442.0" text-anchor="end" >Remaining  ·  times = until reset  ·  tick = expected remaining at this point</text>
@@ -505,28 +509,28 @@
 <text class="fg s b" x="42.0" y="473.0" text-anchor="start" >Claude</text>
 <text class="mut xs" x="235.0" y="473.0" text-anchor="end" >Max 5x</text>
 <text class="mut xs" x="32.0" y="502.0" text-anchor="start" >Session</text>
-<text class="xs num" x="235.0" y="502.0" text-anchor="end"><tspan class="fg b">100% left</tspan><tspan class="faint"> · 1h 55m</tspan></text>
+<text class="xs num" x="235.0" y="502.0" text-anchor="end"><tspan class="fg b">89% left</tspan><tspan class="faint"> · 1h 39m</tspan></text>
 <rect x="32.0" y="509.0" width="203.0" height="3.0" rx="0" class="track"/>
-<rect class="grow t-claude" x="32.0" y="509.0" width="203.0" height="3" style="animation-delay:200ms"/>
-<rect class="tick late" x="108.4" y="507" width="1.5" height="7" style="animation-delay:1000ms"/>
+<rect class="grow t-claude" x="32.0" y="509.0" width="180.7" height="3" style="animation-delay:200ms"/>
+<rect class="tick late" x="98.2" y="507" width="1.5" height="7" style="animation-delay:1000ms"/>
 <text class="mut xs" x="32.0" y="532.0" text-anchor="start" >Weekly</text>
-<text class="xs num" x="235.0" y="532.0" text-anchor="end"><tspan class="fg b">67% left</tspan><tspan class="faint"> · 3d 21h</tspan></text>
+<text class="xs num" x="235.0" y="532.0" text-anchor="end"><tspan class="fg b">64% left</tspan><tspan class="faint"> · 3d 10h</tspan></text>
 <rect x="32.0" y="539.0" width="203.0" height="3.0" rx="0" class="track"/>
-<rect class="grow t-claude" x="32.0" y="539.0" width="136.0" height="3" style="animation-delay:290ms"/>
-<rect class="tick late" x="144.9" y="537" width="1.5" height="7" style="animation-delay:1000ms"/>
+<rect class="grow t-claude" x="32.0" y="539.0" width="129.9" height="3" style="animation-delay:290ms"/>
+<rect class="tick late" x="130.7" y="537" width="1.5" height="7" style="animation-delay:1000ms"/>
 <text class="mut xs" x="32.0" y="562.0" text-anchor="start" >Fable only</text>
-<text class="xs num" x="235.0" y="562.0" text-anchor="end"><tspan class="fg b">100% left</tspan><tspan class="faint"> · 3d 21h</tspan></text>
+<text class="xs num" x="235.0" y="562.0" text-anchor="end"><tspan class="fg b">100% left</tspan><tspan class="faint"> · 3d 10h</tspan></text>
 <rect x="32.0" y="569.0" width="203.0" height="3.0" rx="0" class="track"/>
 <rect class="grow t-claude" x="32.0" y="569.0" width="203.0" height="3" style="animation-delay:380ms"/>
-<rect class="tick late" x="144.9" y="567" width="1.5" height="7" style="animation-delay:1000ms"/>
+<rect class="tick late" x="130.7" y="567" width="1.5" height="7" style="animation-delay:1000ms"/>
 <rect x="263.0" y="461.0" width="3.0" height="14.0" rx="0" class="t-codex"/>
 <text class="fg s b" x="273.0" y="473.0" text-anchor="start" >Codex</text>
 <text class="mut xs" x="466.0" y="473.0" text-anchor="end" >prolite</text>
 <text class="mut xs" x="263.0" y="502.0" text-anchor="start" >Weekly</text>
-<text class="xs num" x="466.0" y="502.0" text-anchor="end"><tspan class="fg b">87% left</tspan><tspan class="faint"> · 1d 3h</tspan></text>
+<text class="xs num" x="466.0" y="502.0" text-anchor="end"><tspan class="fg b">87% left</tspan><tspan class="faint"> · 16h 21m</tspan></text>
 <rect x="263.0" y="509.0" width="203.0" height="3.0" rx="0" class="track"/>
 <rect class="grow t-codex" x="263.0" y="509.0" width="176.6" height="3" style="animation-delay:320ms"/>
-<rect class="tick late" x="294.7" y="507" width="1.5" height="7" style="animation-delay:1120ms"/>
+<rect class="tick late" x="282.6" y="507" width="1.5" height="7" style="animation-delay:1120ms"/>
 <text class="mut xs" x="263.0" y="532.0" text-anchor="start" >Credits</text>
 <text class="fg xs num" x="466.0" y="532.0" text-anchor="end" >351 left</text>
 <text class="mut xs" x="263.0" y="562.0" text-anchor="start" >Reset credits</text>
@@ -553,15 +557,15 @@
 <text class="fg s b" x="735.0" y="473.0" text-anchor="start" >OpenRouter</text>
 <text class="mut xs" x="928.0" y="473.0" text-anchor="end" >Pay as you go</text>
 <text class="mut xs" x="725.0" y="502.0" text-anchor="start" >Credits</text>
-<text class="xs num" x="928.0" y="502.0" text-anchor="end"><tspan class="fg b">87% left</tspan><tspan class="faint"> · $404.12 left</tspan></text>
+<text class="xs num" x="928.0" y="502.0" text-anchor="end"><tspan class="fg b">87% left</tspan><tspan class="faint"> · $402.63 left</tspan></text>
 <rect x="725.0" y="509.0" width="203.0" height="3.0" rx="0" class="track"/>
 <rect class="grow t-openrouter" x="725.0" y="509.0" width="176.6" height="3" style="animation-delay:560ms"/>
 <text class="mut xs" x="725.0" y="532.0" text-anchor="start" >Key cap</text>
-<text class="xs num" x="928.0" y="532.0" text-anchor="end"><tspan class="fg b">87% left</tspan><tspan class="faint"> · $43.49 left</tspan></text>
+<text class="xs num" x="928.0" y="532.0" text-anchor="end"><tspan class="fg b">87% left</tspan><tspan class="faint"> · $43.46 left</tspan></text>
 <rect x="725.0" y="539.0" width="203.0" height="3.0" rx="0" class="track"/>
 <rect class="grow t-openrouter" x="725.0" y="539.0" width="176.6" height="3" style="animation-delay:650ms"/>
 <text class="mut xs" x="725.0" y="562.0" text-anchor="start" >This month</text>
-<text class="fg xs num" x="928.0" y="562.0" text-anchor="end" >$6.51 spent</text>
+<text class="fg xs num" x="928.0" y="562.0" text-anchor="end" >$6.54 spent</text>
 <line class="rule" x1="32.0" y1="618.0" x2="928.0" y2="618.0" stroke-width="1" />
 <text class="mut cap" x="32.0" y="652.0" text-anchor="start" >ACTIVITY · LAST 12 MONTHS</text>
 <text class="faint xs" x="222.0" y="652.0" text-anchor="start" >Color = dominant tool  ·  Shade = daily volume</text>
@@ -1069,11 +1073,11 @@
 <rect x="879.0" y="682.0" width="12.0" height="12.0" rx="2" class="empty"/>
 <rect class="heat t-codex" x="879.0" y="682.0" width="12" height="12" rx="2" fill-opacity="0.55"/>
 <rect x="879.0" y="697.0" width="12.0" height="12.0" rx="2" class="empty"/>
-<rect class="heat t-claude" x="879.0" y="697.0" width="12" height="12" rx="2" fill-opacity="0.85"/>
+<rect class="heat t-claude" x="879.0" y="697.0" width="12" height="12" rx="2" fill-opacity="0.70"/>
 <rect x="879.0" y="712.0" width="12.0" height="12.0" rx="2" class="empty"/>
 <rect class="heat t-claude" x="879.0" y="712.0" width="12" height="12" rx="2" fill-opacity="0.85"/>
 <rect x="879.0" y="727.0" width="12.0" height="12.0" rx="2" class="empty"/>
-<rect class="heat t-claude" x="879.0" y="727.0" width="12" height="12" rx="2" fill-opacity="0.70"/>
+<rect class="heat t-claude" x="879.0" y="727.0" width="12" height="12" rx="2" fill-opacity="0.85"/>
 <rect x="99.0" y="798.0" width="10.0" height="10.0" rx="2" class="t-claude"/>
 <text class="mut xs" x="114.0" y="807.0" text-anchor="start" >Claude  87d</text>
 <rect x="217.0" y="798.0" width="10.0" height="10.0" rx="2" class="t-codex"/>
@@ -1087,5 +1091,5 @@
 <rect x="812.0" y="798.0" width="10.0" height="10.0" rx="2" class="mut" fill-opacity="0.55"/>
 <text class="faint xs" x="806.0" y="807.0" text-anchor="end" >Less</text>
 <line class="rule" x1="32.0" y1="833.0" x2="928.0" y2="833.0" stroke-width="1" />
-<text class="faint xs" x="32.0" y="855.0" text-anchor="start" >Updated 2026-12-09 12:57 UTC+8</text>
+<text class="faint xs" x="32.0" y="855.0" text-anchor="start" >Updated 2026-12-09 23:40 UTC+8</text>
 <text class="faint xs" x="928.0" y="855.0" text-anchor="end" >Tokens: Token Monitor + ccusage (servers)  ·  Limits: CodexBar  ·  Costs are API-equivalent estimates, not billed amounts</text></svg>
