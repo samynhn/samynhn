@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27",
- "repos": "11",
- "stars": "426",
+ "updated": "2026-12-28",
+ "repos": "10",
+ "stars": "428",
  "followers": "13",
- "commits": "79",
- "loc": "162,406",
- "loc_add": "285,642",
- "loc_del": "123,236",
- "contributed": "9",
+ "commits": "73",
+ "loc": "146,833",
+ "loc_add": "269,960",
+ "loc_del": "123,127",
+ "contributed": "8",
  "per_repo": {
   "110_2_NTUT_IOS": [
    20,
@@ -18,11 +18,6 @@
    5,
    7141,
    18
-  ],
-  "my-slide": [
-   6,
-   15682,
-   109
   ],
   "oh-my-docker": [
    1,
